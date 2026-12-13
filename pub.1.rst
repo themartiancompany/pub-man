@@ -250,6 +250,12 @@ Environment variables
 EVMFS_OPTS: options to pass to evmfs when uploading the recipe.
 
 
+Bugs
+====
+
+https://github.com/themartiancompany/pub/-/issues
+
+
 Copyright
 =========
 
