@@ -26,7 +26,7 @@
 
 # Ur application store `pub` publishing program manuals
 
-The [`pub`Ur application store publishing program](
+The [`pub` Ur application store publishing program](
   https://github.com/themartiancompany/pub)
 manuals.
 
@@ -56,7 +56,7 @@ The source code is published on the
   https://github.com/themartiancompany/evmfs)
 so it can't possibly be taken down.
 
-To upgrade the `pub` from `ur` just type
+To upgrade `pub` from `ur` just type
 
 ```bash
 ur \
@@ -71,13 +71,13 @@ tools is hosted on
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
-A package stub has also been released on NPM as `evm-wallet.js` and
+A package stub has also been released on NPM as `publishing-program` and
 can be installed with
 
 ```bash
 npm \
   install \
-    evmfs
+    publishing-program
 ```
 
 ## License
