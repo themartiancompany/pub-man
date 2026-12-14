@@ -26,7 +26,7 @@
 
 # Ur application store `pub` publishing program manuals
 
-The [`pub`Ur application store publishing program](
+The [`pub` Ur application store publishing program](
   https://github.com/themartiancompany/pub)
 manuals.
 
