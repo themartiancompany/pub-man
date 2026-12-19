@@ -17,9 +17,9 @@
 .. |ur-purchase| replace:: **ur-purchase**
 .. _ur-purchase:
      insert.domain.here/ur-purchase.html
-.. |pub| replace:: **pub**
+.. |aspe| replace:: **aspe**
 .. _pub:
-     https://github.com/themartiancompany/pub
+     https://aspe.man.humaninstrumentalityproject.org/aspe.html
 .. _Ur documentation:
      https://ur.docs.humaninstrumentalityproject.org
 .. _Ur Github git repository:
