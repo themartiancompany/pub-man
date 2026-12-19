@@ -24,3 +24,5 @@
      https://ur.docs.humaninstrumentalityproject.org
 .. _Ur Github git repository:
      https://github.com/themartiancompany/ur
+.. _Source code git repository mirror:
+     https://github.com/themartiancompany/pub

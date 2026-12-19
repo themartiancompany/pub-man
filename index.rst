@@ -92,6 +92,9 @@ See also
 .. [9]  `Ur Github git repository`_
 
 
+.. [10]  `Source code git repository mirror`_
+
+
 Bugs
 =======
 
