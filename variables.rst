@@ -18,7 +18,7 @@
 .. _ur-purchase:
      insert.domain.here/ur-purchase.html
 .. |aspe| replace:: **aspe**
-.. _pub:
+.. _aspe:
      https://aspe.man.humaninstrumentalityproject.org/aspe.html
 .. _Ur documentation:
      https://ur.docs.humaninstrumentalityproject.org
