@@ -28,70 +28,69 @@
 
 
 ==============================================================================
-Pub Ur publisher client reference manual pages
+Pub Ur publishing program manual pages
 ==============================================================================
 
-.. image:: https://raw.githubusercontent.com/themartiancompany/ur-data/6e91ae9528911958fe859c8e99c214ee7fac0d40/ur-overlappin.png
+.. image:: https://ur.data.humaninstrumentalityproject.org/ur-overlappin.png
    :alt: Ur logo
    :width: 500px
    :align: center
 
+.. [1]  |pub|_
 
-GNU Bash reference client manual
-==================================
-
-.. [1]  `pub`_
-
-        Reference utility to publish packages on the Ur,
-        the decentralized, distributed, uncensorable, undeletable
-        user repository and application store of Life and DogeOS.
+        Reference program to publish application packages
+        on the Ur.
 
 See also
 ============
 
-.. [2]  `ur`_
+.. [2]  |ur|_
 
-        Ur reference client program.
-
-
-.. [3]  `aspe`_
-
-        Ur reference downloader client.
+        Reference implementation of the Ur,
+        the decentralized, distributed, uncensorable, undeletable,
+        permissionless user repository and application store
+        of Life and DogeOS.
 
 
-.. [4]  `evmfs`_
+.. [3]  |ur-package-info|_
 
-        Ethereum Virtual Machine File System reference client,
-        used by the 'pub' to write recipes undeletably.
-
-
-.. [5]  `evm-gpg`_
-
-        OpenPGP on Ethereum specification reference client,
-        used by the 'pub' to sign the recipes.
+        Command to retrieve various
+        informations about a package published on the
+        user repository.
 
 
-.. [6]  `evm-contract-call`_
+.. [4]  |ur-packages|_
 
-        EVM Toolchain contract caller, used to interact
-        with the programs
-
-
-.. [7]  `Ur documentation`_
-
-        Ur uncensorable and undeletable application store
-        documentation.
+        User Repository packages' list management
 
 
-.. [8]  `LibEVM library`_
+.. [5]  |ur-publishers|_
 
-        The 'pub' program is written using the library's
-        functions.
+        Command through which
+        users can update and retrieve the list of the
+        user repository publishers and register themselves
+        as publishers.
 
 
-.. [9]  `Pub Github git source code repository`_
+.. [6]  |ur-purchase|_
 
-.. [10]  `Documentation authors`_
+        Command to make and manage purchases of applications
+        of other media on the application store.
+
+
+.. [7]  |aspe|_
+
+        Reference Ur universal recipes
+        retrieval tool.
+
+
+.. [8]  `Ur documentation`_
+
+        Ur application store documentation.
+
+
+.. [9]  `Ur Github git repository`_
+
 
 Bugs
 =======

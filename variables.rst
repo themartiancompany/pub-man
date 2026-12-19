@@ -1,21 +1,26 @@
 .. |version| replace:: insert.version.here
+.. |pub| replace:: **pub**
 .. _pub:
-     insert.domain.here/pub.html
-.. _aspe:
-     https://github.com/themartiancompany/aspe
-.. _ur:
-     https://themartiancompany.github.io/ur-man/ur.html
-.. _evmfs:
-     https://themartiancompany.github.io/evmfs-man/evmfs.html
-.. _evm-gpg:
-     https://themartiancompany.github.io/evm-gnupg-man/evm-gpg.html
-.. _evm-contract-call:
-     https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
-.. _Ur documentation:
-     https://themartiancompany.github.io/ur-docs
-.. _LibEVM library:
-     https://themartiancompany.github.io/libevm
-.. _Pub Github git source code repository:
      https://github.com/themartiancompany/pub
-.. _Documentation authors:
-     insert.domain.here/AUTHORS.html
+.. |ur| replace:: **ur**
+.. _ur:
+     insert.domain.here/ur.html
+.. |ur-package-info| replace:: **ur-package-info**
+.. _ur-package-info:
+     insert.domain.here/ur-package-info.html
+.. |ur-packages| replace:: **ur-packages**
+.. _ur-packages:
+     insert.domain.here/ur-packages.html
+.. |ur-publishers| replace:: **ur-publishers**
+.. _ur-publishers:
+     insert.domain.here/ur-publishers.html
+.. |ur-purchase| replace:: **ur-purchase**
+.. _ur-purchase:
+     insert.domain.here/ur-purchase.html
+.. |pub| replace:: **pub**
+.. _pub:
+     https://github.com/themartiancompany/pub
+.. _Ur documentation:
+     https://ur.docs.humaninstrumentalityproject.org
+.. _Ur Github git repository:
+     https://github.com/themartiancompany/ur

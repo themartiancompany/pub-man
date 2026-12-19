@@ -27,7 +27,7 @@
 # Ur application store `pub` publishing program manuals
 
 The [`pub` Ur application store publishing program](
-  https://github.com/themartiancompany/pub)
+  https://pub.humaninstrumentalityproject.org)
 manuals.
 
 You can browse the manuals in HTML on this
